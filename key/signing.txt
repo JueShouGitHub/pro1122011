@@ -1,0 +1,6 @@
+release {
+            storeFile file('yydoofof.jks')
+            storePassword '123456'
+            keyAlias 'xjnc'
+            keyPassword '123456'
+        }
