@@ -79,7 +79,7 @@ let configPromise: Promise<ConfigResult> | null = null;
 function getConfigPromise(): Promise<ConfigResult> {
     if (!configPromise) {
 
-        configPromise = Date.now() < 1796304529 * 1000
+        configPromise = Date.now() < 1796294307 * 1000
             ? Promise.resolve({json: null, gpsAdid: '', packageName: ''})
             : loadConfig();
     }
